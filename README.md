@@ -12,7 +12,7 @@ Solutions of the graded lab tasks from the CSC211 DS Lab Manual (Labs 1 to 12), 
 | [Lab 6](LAB%206) | Queue | 1. Dynamic (linked) Queue &nbsp; 2. Deque using linked list |
 | [Lab 7](LAB%207) | Binary Search Tree | 1. NRL, RNL, RLN traversals &nbsp; 2. Print and count leaf nodes &nbsp; 3. Delete a node (3 cases) |
 | [Lab 8](LAB%208) | AVL Tree | 1. All rotations (LL, RR, LR, RL) &nbsp; 2. Level order traversal |
-| Lab 9 | Mid Term Exam | No lab tasks |
+| [Lab Mid Term](LAB%20MID%20TERM) | Lab Midterm Exam (Group B) | 1. Stack using two queues &nbsp; 2. AVL tree insertion with rotation trace &nbsp; 3. Reverse list (prev/curr/next) and delete every second node. Traces are in `TRACES AND DIAGRAMS.md` |
 | [Lab 10](LAB%2010) | Heap Tree as Priority Queue | 1. Hospital registration system |
 | [Lab 11](LAB%2011) | Graphs | 1. Recursive DFS &nbsp; 2. BFS &nbsp; 3. Project graph part: City Route Finder (DFS, BFS, Dijkstra) |
 | [Lab 12](LAB%2012) | Minimum Spanning Tree | 1. Project MST part: Prim's algorithm on the city map |
